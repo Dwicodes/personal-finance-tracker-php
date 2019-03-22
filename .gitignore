@@ -1,0 +1,33 @@
+# Environment files
+.env
+.env.local
+.env.production
+
+# Logs
+logs/*.log
+logs/*.txt
+
+# Cache
+cache/
+temp/
+
+# Uploads (if any)
+uploads/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.backup
+*.bak
+*.tmp
+
+# Sensitive configuration
+config/local.php
